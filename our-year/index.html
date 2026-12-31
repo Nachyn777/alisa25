@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:#422934;background:#faf5ec;font:16px/1.5 Arial,sans-serif}button,input,textarea,select{font:inherit;color:inherit}button,select,.upload{cursor:pointer}button,.upload{border:0;background:none;padding:11px 17px;border-radius:30px;font-weight:600;font-size:14px}button:hover,.upload:hover{filter:brightness(.93);text-decoration:underline}header{background:linear-gradient(160deg,#211f38,#50304b 70%,#bc6973);position:relative;overflow:hidden;color:#fff4db}nav,.intro,main{max-width:1100px;width:90%;margin:auto;position:relative}nav,.row,.tabs,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}nav{padding:22px 0;border-bottom:1px solid #fff3}nav b{font:italic 27px Georgia,serif}nav b span{color:#ff9294}nav button{border:1px solid #fff6}select{background:transparent;border:none}option{color:#352537}.intro{padding:48px 0 94px;pointer-events:none}h1,h2,h3{font:normal 40px/1.07 Georgia,serif;margin:12px 0}h1{font-size:clamp(64px,7vw,100px);line-height:.96;letter-spacing:-.045em}i{color:#ffaaa9}.intro p{max-width:390px;color:#ffe9e2;margin:22px 0 0}.small{letter-spacing:.18em;text-transform:uppercase;font:bold 11px/1.6 Arial;color:#f6cb91}#scene{position:absolute;right:0;bottom:0;height:100%;width:68%}main{max-width:940px;margin-top:-44px;margin-bottom:50px}article{padding:30px 48px 40px;background:#fffcf7;border-radius:28px;box-shadow:0 12px 50px #5c282412}.tabs{border-radius:28px;background:#f4ede7;padding:5px;gap:3px}.tabs button{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.active,.primary{background:#a62d46;color:white}.light,.upload{background:#f6e8e7;color:#932d42}.muted,footer{font-size:14px;color:#79676a}.bar{height:4px;background:#eee3dc;border-radius:5px;margin:12px 0 25px}.bar div{height:100%;background:#c45464;border-radius:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}label{display:block;font-weight:600;font-size:15px}textarea,input:not([type=checkbox]){width:100%;display:block;border:1px solid #e6d9d4;background:#fffefa;padding:14px;border-radius:14px;font-weight:400;margin:8px 0 0;font-size:16px}textarea{resize:vertical;height:112px}input:focus,textarea:focus{outline:2px solid #b94a60}footer{flex-wrap:wrap;margin:15px 0}footer button{padding:6px}#panel{scroll-margin:20px}.pic{max-height:160px;max-width:100%;border-radius:16px;display:block;margin:15px auto}.primary{padding:14px 24px}.summary{display:grid;grid-template-columns:1fr 1fr;gap:28px}.check{margin:10px 0;font-weight:400;overflow-wrap:anywhere}input[type=checkbox]{accent-color:#a62d46;width:17px;height:17px;vertical-align:middle}#card{width:100%;display:block;border-radius:13px;margin:0 auto 15px}#preview{text-align:center}.summary aside{max-height:620px;overflow:auto}#panel .small{color:#a62d46}.wrap{flex-wrap:wrap}details{margin-top:20px}summary{cursor:pointer}#sky{position:absolute;width:100%;height:100%}
 @media(max-width:760px){#scene{width:100%;height:auto;aspect-ratio:800/490}.intro{padding:25px 0 45vw}.intro p{max-width:68%;font-size:14px;margin-top:12px}nav{padding:13px 0}nav b{font-size:22px}nav button,button{padding:9px 11px;font-size:13px}h1{font-size:56px}h2{font-size:32px}main{margin-top:-22px;width:94%}article{padding:17px 14px 24px;border-radius:21px}.grid,.summary{grid-template-columns:1fr;gap:14px}.tabs button{padding:11px 4px;font-size:13px}.summary aside{max-height:none}.primary{padding:13px 18px}.small{font-size:10px}.muted{font-size:13px}footer{justify-content:center}.intro .small{letter-spacing:.11em}}
-</style></head>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:18px}.cards section{min-width:0;text-align:center}.cards img,.missing{display:block;width:100%;aspect-ratio:4/5;border-radius:12px;background:#f4ede7;margin-bottom:12px}.cards img[hidden],.missing[hidden]{display:none}.missing{display:grid;place-items:center;padding:15px}.cards details{text-align:left}.cards h3{font-size:23px;overflow-wrap:anywhere}.cards button:disabled{opacity:.45;cursor:default}.cards summary{color:#932d42;font-weight:bold}.cards .primary{width:100%}</style></head>
 <body><header><svg id="sky" aria-hidden="true"></svg>
 <svg id="scene" viewBox="0 0 800 490" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
 <defs>
@@ -36,7 +36,7 @@
 <path fill="#ff8d8a" d="M389 162C329 126 375 105 388 130C404 100 444 128 389 162"/>
 <g id="snow"></g></svg>
 <nav><b><span>♥</span> Момент</b><div class="row"><select id="year" aria-label="Год"></select><button onclick="show(3)">♡ Итоги года</button></div></nav>
-<div class="intro"><span class="small">✦ &nbsp; Новогодняя анкета для двоих</span><h1>Наш год<br><i>вдвоём</i></h1><p>Вспомните год по отдельности, а потом вместе выберите моменты для вашей открытки.</p></div></header>
+<div class="intro"><span class="small">✦ &nbsp; Новогодняя анкета для двоих</span><h1>Наш год<br><i>вдвоём</i></h1><p>Вспомните год по отдельности, а потом вместе выберите моменты для трёх открыток.</p></div></header>
 <main><article id="panel"><div class="tabs" id="tabs"></div><section id="form"></section></article>
 <footer><span id="status"></span><button onclick="clearData()">Очистить этот год</button></footer></main>
 <script>
@@ -69,7 +69,7 @@ f.innerHTML='<br><div class="row"><span class="small">Часть '+(step+1)+' и
 (step===0&&who!==2?'<label>Имя<input id="person" placeholder="Как тебя зовут?" maxlength="24" value="'+esc(d.name)+'"></label>':'')+
 '<div class="grid">'+questions(who).map((q,i)=>Math.floor(i/4)===step?'<label>'+q+'<textarea maxlength="400" data-i="'+i+'" placeholder="'+(i===4?'Исполнитель и название':'Ваш ответ…')+'">'+esc(d.a[i])+'</textarea></label>':'').join('')+'</div>'+
 (step===1?'<label class="upload">＋ Любимая фотография<input type="file" id="photo" accept="image/*" hidden></label>'+(d.photo?'<img alt="Выбранное фото" class="pic" src="'+d.photo+'"><button onclick="data[who].photo=\'\';save();render()">Удалить фото</button>':'')+'<br><br>':'')+
-'<div class="row"><button onclick="show('+(step?who+','+(step-1):'3')+')">'+(step?'← Назад':'К итогам')+'</button><button class="primary" onclick="show('+(step<2?who+','+(step+1):who+1)+')">'+(step<2?'Дальше →':['Передать партнёру →','Заполнить вместе →','Собрать открытку →'][who])+'</button></div>'+
+'<div class="row"><button onclick="show('+(step?who+','+(step-1):'3')+')">'+(step?'← Назад':'К итогам')+'</button><button class="primary" onclick="show('+(step<2?who+','+(step+1):who+1)+')">'+(step<2?'Дальше →':['Передать партнёру →','Заполнить вместе →','Собрать открытки →'][who])+'</button></div>'+
 (who!==2?'<details><summary>Заполняете на разных телефонах?</summary><p class="muted">Каждый может начать во вкладке «Я». Галочки в итогах влияют только на открытку. Скачайте файл со всеми ответами этой личной анкеты, включая фото, и передайте его партнёру приватно. На втором телефоне откройте свободную личную вкладку и загрузите файл. Автоматической синхронизации нет.</p><button class="light" onclick="send()">Скачать мои ответы</button> <label class="upload" style="display:inline-block">Загрузить ответы<input type="file" hidden id="receive" accept=".json"></label></details>':'')
 if($('person'))$('person').oninput=e=>{d.name=e.target.value;tabs();save()}
 f.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{d.a[t.dataset.i]=t.value;save();let c=d.a.filter(x=>x.trim()).length;$('count').textContent=c+' из 12 ответов';f.querySelector('.bar div').style.width=c/12*100+'%'})
@@ -79,31 +79,48 @@ if($('receive'))$('receive').onchange=async e=>{let v=version;try{let file=e.tar
 function download(url,name){let link=document.createElement('a');link.download=name;link.href=url;link.click()}
 function send(){if(confirm('В файл войдут все ответы и фотография этой личной анкеты. Скачать?')){let url=URL.createObjectURL(new Blob([JSON.stringify({...data[who],year:Y.value})],{type:'application/json'}));download(url,'moment-'+Y.value+'-'+(who+1)+'.json');setTimeout(()=>URL.revokeObjectURL(url),30000)}}
 function label(i){return i===8?labels[i]+(+Y.value+1):labels[i]}
+let stamp=[0,0,0]
 function results(){
-let list=data.map((d,j)=>{let items=[...d.a,d.photo].map((x,i)=>x.trim()?'<label class="check"><input type="checkbox" '+(d.off.includes(i)?'':'checked')+' onchange="toggle('+j+','+i+',this.checked)"> '+(i===12?'Фотография':label(i)+' — '+esc(x))+'</label>':'').join('');return items?'<h3 style="font-size:24px">'+esc(title(j))+'</h3>'+items:''}).join('')
-$('form').innerHTML='<h2 style="margin-top:28px">Открытка на память</h2>'+(list?'<p class="muted">Оставьте галочки у того, чем хотите поделиться. Для короткой открытки выберите 3–5 ответов.</p><div class="summary"><aside>'+list+'</aside><div id="preview"><img id="card" alt="Ваша открытка"><button id="png" class="primary" onclick="download($(\'card\').src,\'moment-\'+Y.value+\'.png\')">Скачать PNG ↓</button><p class="muted">Можно также удерживать картинку для сохранения.</p></div></div>':'<p>Здесь появятся ваши воспоминания. Для начала хватит одного ответа или фотографии.</p><button class="primary" onclick="show(0)">Начать анкету →</button>')
-if(list)draw()
+$('form').innerHTML='<h2 style="margin-top:28px">Три открытки на память</h2><p class="muted">Две личные и одна общая. Под каждой можно выбрать ответы и фото. Размер всегда 1080 × 1350.</p><div class="cards">'+data.map((d,j)=>{
+let items=[...d.a,d.photo].map((x,i)=>x.trim()?'<label class="check"><input type="checkbox" '+(d.off.includes(i)?'':'checked')+' onchange="toggle('+j+','+i+',this.checked)"> '+(i===12?'Фотография':label(i)+' — '+esc(x))+'</label>':'').join('')
+return '<section><h3>'+esc(title(j))+'</h3><img hidden id="card'+j+'" alt="Открытка '+(j+1)+'"><div class="missing" id="msg'+j+'"></div><button disabled class="primary" id="png'+j+'" onclick="getCard('+j+')">Скачать PNG ↓</button>'+(items?'<details id="opt'+j+'"><summary>Выбрать ответы и фото</summary>'+items+'</details>':'')+'<button onclick="show('+j+')">К вопросам →</button></section>'
+}).join('')+'</div>'
+data.forEach((_,j)=>draw(j))
 }
-function toggle(j,i,on){let d=data[j];d.off=on?d.off.filter(x=>x!==i):[...d.off,i];save();draw()}
-async function draw(){
-let v=++version;$('png').disabled=true
-let c=document.createElement('canvas'),g=c.getContext('2d'),ops=[],y=298
-function line(t,font,color,space){ops.push({t,font,color,y});y+=space}
-for(let j of [2,0,1]){
-let d=data[j],a=d.a.map((x,i)=>d.off.includes(i)?'':x.trim()),photo=d.photo&&!d.off.includes(12)
-if(!a.some(Boolean)&&!photo)continue
-line(title(j),'italic 54px Georgia','#ac304b',58)
-if(photo){let img=new Image();img.src=d.photo;try{await img.decode();let k=Math.min(842/img.width,680/img.height);ops.push({img,y,w:k*img.width,h:k*img.height});y+=k*img.height+65}catch{}}
-a.forEach((s,i)=>{if(!s)return;line(label(i).toUpperCase(),'bold 25px Arial','#a54355',50);let str='';g.font='41px Georgia';for(let word of s.split(/\s+/)){if(str&&g.measureText(str+' '+word).width>894){line(str,g.font,'#382538',50);str=''}if(str)str+=' ';for(let ch of word){if(g.measureText(str+ch).width>894){line(str,g.font,'#382538',50);str=''}str+=ch}}line(str,g.font,'#382538',80)});y+=26
+function getCard(j){download($('card'+j).src,'Moment-'+Y.value+'-'+['01','02','Together'][j]+'.png')}
+function toggle(j,i,on){let d=data[j];d.off=on?d.off.filter(x=>x!==i):[...d.off,i];save();draw(j)}
+async function draw(j){
+let v=++stamp[j],d=data[j],card=$('card'+j),msg=$('msg'+j),btn=$('png'+j)
+function warn(t){card.hidden=true;msg.hidden=false;msg.textContent=t;btn.disabled=true}
+warn('Готовим открытку…')
+let rows=d.a.map((x,i)=>[i,x.trim()]).filter(([i,x])=>x&&!d.off.includes(i)),pic
+if(d.photo&&!d.off.includes(12)){pic=new Image();pic.src=d.photo;try{await pic.decode()}catch{return warn('Загрузите фото заново или уберите его из открытки.')}}
+if(v!==stamp[j]||!card.isConnected)return
+if(!rows.length&&!pic)return warn($('opt'+j)?'Отметьте хотя бы один ответ или фото ниже.':'Добавьте ответ или фотографию в этом разделе.')
+let c=document.createElement('canvas'),g=c.getContext('2d');c.width=1080;c.height=1350
+let ink=['#972f4a','#294e52','#422945'][j],cream='#fff7e9'
+g.fillStyle=ink;g.fillRect(0,0,1080,1350);g.fillStyle=cream;g.beginPath();g.roundRect(25,25,1030,1300,44);g.fill()
+function print(s,y,size,color=ink,font='Georgia'){g.fillStyle=color;g.textAlign='center';g.font=size+'px '+font;g.fillText(s,540,y,918)}
+print('✦    '+Y.value+'    ✦',94,34)
+print(j===2?'Наш год вдвоём':title(j),188,80)
+print('♥   Момент',1280,35)
+let ops,h,z,ph
+for(z=54;z>=28;z--){
+ops=[];h=0;ph=pic?(rows.length?Math.min(530,z*9):960):0
+for(let [i,s] of rows){
+let f=Math.round(z*.71);h+=f+6;ops.push([label(i).toUpperCase(),h,f,ink,'Arial']);g.font=z+'px Georgia'
+let l=''
+function flush(){h+=z*1.16;ops.push([l,h,z,'#352438']);l=''}
+for(let w of s.split(/\s+/)){if(l&&g.measureText(l+' '+w).width>912)flush();if(l)l+=' ';for(let ch of w){if(g.measureText(l+ch).width>912)flush();l+=ch}}
+flush();h+=z*.5
 }
-if(v!==version)return
-if(!ops.length){$('card').removeAttribute('src');$('card').alt='Выберите хотя бы один пункт';return}
-let H=Math.max(1350,y+100),k=Math.min(1,15500/H);c.width=1080*k;c.height=H*k;g.scale(k,k);g.fillStyle='#37243c';g.fillRect(0,0,1080,H);g.fillStyle='#fff5e6';g.beginPath();g.roundRect(32,32,1016,H-64,45);g.fill()
-g.textAlign='center';g.fillStyle='#ae2946';g.font='italic 77px Georgia';g.fillText('Наш год вдвоём',540,139);g.font='36px Georgia';g.fillText('✦    '+Y.value+'    ✦',540,207)
-for(let o of ops){if(o.img){g.drawImage(o.img,540-o.w/2,o.y,o.w,o.h);continue}g.fillStyle=o.color;g.font=o.font;g.fillText(o.t,540,o.y,900)}
-g.fillStyle='#ae2946';g.font='italic 36px Georgia';g.fillText('♥   Момент',540,H-80)
-if(y<1040){g.font='105px Georgia';g.fillText('❄',540,(y+H-75)/2)}
-$('card').src=c.toDataURL();$('png').disabled=false
+if(h+ph<=973)break
+}
+if(z<28)return warn('Текста слишком много для одной открытки. Снимите несколько галочек ниже. Все ответы сохранятся.')
+let y=228+(973-h-ph)/2
+if(pic){let k=Math.min(900/pic.width,ph/pic.height),w=k*pic.width,b=k*pic.height;g.save();g.beginPath();g.roundRect(540-w/2,y+(ph-b)/2,w,b,24);g.clip();g.drawImage(pic,540-w/2,y+(ph-b)/2,w,b);g.restore();y+=ph+18}
+for(let [s,a,...args] of ops)print(s,y+a,...args)
+card.src=c.toDataURL();card.hidden=false;msg.hidden=true;btn.disabled=false
 }
 load()
 </script></body></html>
